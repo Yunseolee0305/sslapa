@@ -1,0 +1,5 @@
+{
+  "name": "kpbl-simulator",
+  "private": true,
+  "engines": { "node": ">=18" }
+}
